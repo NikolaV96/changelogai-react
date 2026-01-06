@@ -1,0 +1,483 @@
+/* ============================================
+   @changelogai/react - Changelog Display Styles
+   ============================================ */
+
+/* Container */
+.changelogai-container {
+  position: relative;
+}
+
+.changelogai-with-timeline {
+  padding-left: 2rem;
+}
+
+/* Timeline */
+.changelogai-timeline-line {
+  position: absolute;
+  left: 7px;
+  top: 0.5rem;
+  bottom: 0.5rem;
+  width: 1px;
+  background-color: #e5e7eb;
+}
+
+.changelogai-timeline-dot {
+  position: absolute;
+  left: -2rem;
+  top: 2rem;
+  width: 15px;
+  height: 15px;
+  border-radius: 50%;
+  background-color: #3b82f6;
+  border: 4px solid #ffffff;
+  box-shadow: 0 0 0 1px #e5e7eb;
+}
+
+/* List */
+.changelogai-list {
+  display: flex;
+  flex-direction: column;
+  gap: 2rem;
+}
+
+/* Item */
+.changelogai-item {
+  position: relative;
+}
+
+/* Card */
+.changelogai-card {
+  background-color: #ffffff;
+  border: 1px solid #e5e7eb;
+  border-radius: 0.5rem;
+  overflow: hidden;
+  transition: border-color 0.2s ease;
+}
+
+.changelogai-card:hover {
+  border-color: rgba(59, 130, 246, 0.3);
+}
+
+.changelogai-card-header {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0.75rem;
+  padding: 1.5rem 2rem 0;
+}
+
+/* Version Badge */
+.changelogai-version {
+  display: inline-flex;
+  align-items: center;
+  padding: 0.25rem 0.75rem;
+  font-size: 1rem;
+  font-weight: 600;
+  border: 1px solid #e5e7eb;
+  border-radius: 0.375rem;
+  background-color: #f9fafb;
+  color: #111827;
+}
+
+/* Date */
+.changelogai-date {
+  font-size: 0.875rem;
+  color: #6b7280;
+}
+
+/* Content */
+.changelogai-content {
+  padding: 1.5rem 2rem 2rem;
+}
+
+/* ============================================
+   TipTap Editor Styles
+   ============================================ */
+
+.changelogai-editor {
+  font-size: 1rem;
+  line-height: 1.75;
+  color: #374151;
+}
+
+.changelogai-editor .ProseMirror {
+  outline: none;
+}
+
+.changelogai-editor .ProseMirror > * + * {
+  margin-top: 0.75em;
+}
+
+/* Headings */
+.changelogai-editor h1 {
+  font-size: 2em;
+  font-weight: 700;
+  margin-top: 1.5em;
+  margin-bottom: 0.5em;
+  color: #111827;
+}
+
+.changelogai-editor h2 {
+  font-size: 1.5em;
+  font-weight: 600;
+  margin-top: 1.25em;
+  margin-bottom: 0.5em;
+  color: #111827;
+}
+
+.changelogai-editor h3 {
+  font-size: 1.25em;
+  font-weight: 600;
+  margin-top: 1em;
+  margin-bottom: 0.5em;
+  color: #111827;
+}
+
+/* Paragraphs */
+.changelogai-editor p {
+  margin: 0.75em 0;
+}
+
+/* Lists */
+.changelogai-editor ul,
+.changelogai-editor ol {
+  padding-left: 1.5em;
+  margin: 0.75em 0;
+}
+
+.changelogai-editor li {
+  margin: 0.25em 0;
+}
+
+.changelogai-editor ul {
+  list-style-type: disc;
+}
+
+.changelogai-editor ol {
+  list-style-type: decimal;
+}
+
+/* Task Lists */
+.changelogai-editor ul[data-type="taskList"] {
+  list-style: none;
+  padding-left: 0;
+}
+
+.changelogai-editor ul[data-type="taskList"] li {
+  display: flex;
+  align-items: flex-start;
+  gap: 0.5rem;
+}
+
+.changelogai-editor ul[data-type="taskList"] li > label {
+  flex-shrink: 0;
+  margin-top: 0.25em;
+}
+
+.changelogai-editor ul[data-type="taskList"] li > div {
+  flex: 1;
+}
+
+/* Blockquotes */
+.changelogai-editor blockquote {
+  border-left: 4px solid #e5e7eb;
+  padding-left: 1rem;
+  margin: 1em 0;
+  color: #6b7280;
+  font-style: italic;
+}
+
+/* Code */
+.changelogai-editor code {
+  background-color: #f3f4f6;
+  padding: 0.125em 0.25em;
+  border-radius: 0.25rem;
+  font-size: 0.875em;
+  font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+}
+
+.changelogai-editor pre {
+  background-color: #1f2937;
+  color: #f9fafb;
+  padding: 1rem;
+  border-radius: 0.5rem;
+  overflow-x: auto;
+  margin: 1em 0;
+}
+
+.changelogai-editor pre code {
+  background: none;
+  padding: 0;
+  color: inherit;
+}
+
+/* Images */
+.changelogai-editor img {
+  max-width: 100%;
+  height: auto;
+  border-radius: 0.5rem;
+  margin: 1em 0;
+}
+
+/* Links */
+.changelogai-editor a {
+  color: #3b82f6;
+  text-decoration: underline;
+}
+
+.changelogai-editor a:hover {
+  color: #2563eb;
+}
+
+/* Horizontal Rule */
+.changelogai-editor hr {
+  border: none;
+  border-top: 1px solid #e5e7eb;
+  margin: 2em 0;
+}
+
+/* Highlight */
+.changelogai-editor mark {
+  background-color: #fef08a;
+  padding: 0.125em 0.25em;
+  border-radius: 0.125rem;
+}
+
+/* Subscript & Superscript */
+.changelogai-editor sub {
+  font-size: 0.75em;
+}
+
+.changelogai-editor sup {
+  font-size: 0.75em;
+}
+
+/* ============================================
+   Loading States
+   ============================================ */
+
+.changelogai-loading {
+  display: flex;
+  flex-direction: column;
+  gap: 2rem;
+}
+
+.changelogai-skeleton-card {
+  background-color: #ffffff;
+  border: 1px solid #e5e7eb;
+  border-radius: 0.5rem;
+  padding: 2rem;
+}
+
+.changelogai-skeleton-header {
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+  margin-bottom: 1rem;
+}
+
+.changelogai-skeleton {
+  background: linear-gradient(90deg, #f3f4f6 25%, #e5e7eb 50%, #f3f4f6 75%);
+  background-size: 200% 100%;
+  animation: changelogai-shimmer 1.5s infinite;
+  border-radius: 0.25rem;
+}
+
+.changelogai-skeleton-version {
+  width: 5rem;
+  height: 1.5rem;
+}
+
+.changelogai-skeleton-date {
+  width: 8rem;
+  height: 1rem;
+}
+
+.changelogai-skeleton-line {
+  width: 100%;
+  height: 1rem;
+  margin-bottom: 0.5rem;
+}
+
+.changelogai-skeleton-line-medium {
+  width: 75%;
+}
+
+.changelogai-skeleton-line-short {
+  width: 50%;
+}
+
+@keyframes changelogai-shimmer {
+  0% {
+    background-position: -200% 0;
+  }
+  100% {
+    background-position: 200% 0;
+  }
+}
+
+/* ============================================
+   Error State
+   ============================================ */
+
+.changelogai-error {
+  display: flex;
+  align-items: flex-start;
+  gap: 0.75rem;
+  padding: 1rem;
+  background-color: #fef2f2;
+  border: 1px solid #fecaca;
+  border-radius: 0.5rem;
+  color: #991b1b;
+}
+
+.changelogai-error-icon {
+  flex-shrink: 0;
+  margin-top: 0.125rem;
+}
+
+.changelogai-error-content {
+  flex: 1;
+}
+
+.changelogai-error-title {
+  font-weight: 600;
+  margin: 0 0 0.25rem;
+  font-size: 0.875rem;
+}
+
+.changelogai-error-message {
+  margin: 0;
+  font-size: 0.875rem;
+}
+
+/* ============================================
+   Empty State
+   ============================================ */
+
+.changelogai-empty {
+  background-color: #ffffff;
+  border: 1px solid #e5e7eb;
+  border-radius: 0.5rem;
+  padding: 3rem;
+  text-align: center;
+}
+
+.changelogai-empty p {
+  margin: 0;
+  color: #6b7280;
+}
+
+/* ============================================
+   Dark Mode Support
+   ============================================ */
+
+@media (prefers-color-scheme: dark) {
+  .changelogai-timeline-line {
+    background-color: #374151;
+  }
+
+  .changelogai-timeline-dot {
+    border-color: #111827;
+    box-shadow: 0 0 0 1px #374151;
+  }
+
+  .changelogai-card {
+    background-color: #1f2937;
+    border-color: #374151;
+  }
+
+  .changelogai-card:hover {
+    border-color: rgba(59, 130, 246, 0.5);
+  }
+
+  .changelogai-version {
+    background-color: #374151;
+    border-color: #4b5563;
+    color: #f9fafb;
+  }
+
+  .changelogai-date {
+    color: #9ca3af;
+  }
+
+  .changelogai-editor {
+    color: #d1d5db;
+  }
+
+  .changelogai-editor h1,
+  .changelogai-editor h2,
+  .changelogai-editor h3 {
+    color: #f9fafb;
+  }
+
+  .changelogai-editor blockquote {
+    border-color: #4b5563;
+    color: #9ca3af;
+  }
+
+  .changelogai-editor code {
+    background-color: #374151;
+  }
+
+  .changelogai-editor hr {
+    border-color: #374151;
+  }
+
+  .changelogai-skeleton-card {
+    background-color: #1f2937;
+    border-color: #374151;
+  }
+
+  .changelogai-skeleton {
+    background: linear-gradient(90deg, #374151 25%, #4b5563 50%, #374151 75%);
+    background-size: 200% 100%;
+  }
+
+  .changelogai-error {
+    background-color: rgba(127, 29, 29, 0.2);
+    border-color: rgba(248, 113, 113, 0.3);
+    color: #fca5a5;
+  }
+
+  .changelogai-empty {
+    background-color: #1f2937;
+    border-color: #374151;
+  }
+
+  .changelogai-empty p {
+    color: #9ca3af;
+  }
+}
+
+/* ============================================
+   Responsive Design
+   ============================================ */
+
+@media (max-width: 768px) {
+  .changelogai-with-timeline {
+    padding-left: 0;
+  }
+
+  .changelogai-timeline-line,
+  .changelogai-timeline-dot {
+    display: none;
+  }
+
+  .changelogai-card-header {
+    padding: 1rem 1.25rem 0;
+  }
+
+  .changelogai-content {
+    padding: 1rem 1.25rem 1.25rem;
+  }
+
+  .changelogai-version {
+    font-size: 0.875rem;
+    padding: 0.125rem 0.5rem;
+  }
+
+  .changelogai-date {
+    font-size: 0.75rem;
+  }
+}
